@@ -6,29 +6,21 @@ import { Eye, Plus, Star } from 'lucide-react';
 import WishlistButton from '@/components/WishlistButton';
 import ShowImage from '@/common/image/ShowImage';
 
-export default function ProductCard({
-  product,
-  liked,
-  onQuickView,
-  onQuickAdd,
-}) {
+export default function ProductCard({ product, liked, onQuickView }) {
   const {
     slug,
     title,
     image,
     price,
-    final_price: finalPrice,
-    has_discount: hasDiscount,
+
+    discount,
     stock,
     category,
     sizes = [],
     fabrics = [],
     rating,
   } = product;
-  console.log(image);
-  const discountPercent = hasDiscount
-    ? Math.round(100 - (finalPrice / price) * 100)
-    : 0;
+  console.log(product);
 
   return (
     <motion.div
@@ -54,9 +46,9 @@ export default function ProductCard({
 
         {/* badges */}
         <div className='absolute top-3 right-3 flex flex-col gap-1.5 z-10'>
-          {hasDiscount && (
+          {discount && (
             <span className='bg-secondary text-white text-[11px] font-medium px-2.5 py-1 rounded-full'>
-              ٪{discountPercent}-
+              ٪{discount.value}-
             </span>
           )}
           {product.is_special && (
@@ -90,15 +82,6 @@ export default function ProductCard({
             className='flex-1 bg-white/95 backdrop-blur text-primary text-xs font-medium rounded-full py-2 flex items-center justify-center gap-1.5 hover:bg-white'>
             <Eye size={14} /> مشاهده سریع
           </button>
-          {stock > 0 && (
-            <button
-              type='button'
-              onClick={() => onQuickAdd?.(product)}
-              className='bg-primary text-white rounded-full p-2.5 hover:bg-primary/90'
-              title='افزودن سریع'>
-              <Plus size={14} />
-            </button>
-          )}
         </div>
       </div>
 
@@ -118,14 +101,20 @@ export default function ProductCard({
         )}
 
         <div className='flex items-center gap-2 mt-1.5'>
-          {hasDiscount && (
-            <span className='text-xs text-gray-400 line-through'>
-              {price.toLocaleString()}
+          {discount ? (
+            <>
+              <span className='text-xs text-gray-400 line-through'>
+                {price.toLocaleString()}
+              </span>
+              <span className='text-sm font-semibold text-primary'>
+                {discount.final_price.toLocaleString()} تومان
+              </span>
+            </>
+          ) : (
+            <span className='text-sm font-semibold text-primary'>
+              {price.toLocaleString()} تومان
             </span>
           )}
-          <span className='text-sm font-semibold text-primary'>
-            {finalPrice.toLocaleString()} تومان
-          </span>
         </div>
 
         {sizes.length > 0 && (
@@ -153,7 +142,7 @@ export default function ProductCard({
                 className='w-6 h-6 rounded-full overflow-hidden border-2 border-white relative bg-gray-100'>
                 {f.image && (
                   <ShowImage
-                    src={f.image}
+                    src={f.image.currentImage}
                     alt={f.title}
                     fill
                     className='object-cover'

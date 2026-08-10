@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { Form, Formik } from 'formik';
 import SelectDropdown from '@/common/inputs/Selector';
 import AddToCart from '@/components/cart/AddToCart';
+import MobileAddToCart from '@/components/cart/MobileAddToCart';
 
 const ProductDetails = ({ product }) => {
   const {
@@ -198,7 +199,7 @@ const ProductDetails = ({ product }) => {
             )}
 
             {/* Price */}
-            <div className='py-4 border-y border-slate-100'>
+            <div className='py-4 border-y border-slate-100 hidden lg:block'>
               {activeDiscount ? (
                 <div className='flex flex-col gap-2'>
                   <div className='flex items-center gap-2'>
@@ -258,25 +259,16 @@ const ProductDetails = ({ product }) => {
                     </div>
                   </Form>
 
-                  {/* Mobile sticky add-to-cart bar */}
-                  <div className='lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-100 px-4 py-3'>
-                    <div className='flex items-center gap-3'>
-                      <span className='shrink-0 text-base font-semibold text-slate-900'>
-                        {Number(displayPrice).toLocaleString()}
-                        <span className='block text-[11px] font-normal text-slate-400'>
-                          تومان
-                        </span>
-                      </span>
-                      <div className='flex-1'>
-                        <AddToCart
-                          product={product}
-                          selectedSize={selectedSize}
-                          selectedAttributes={buildAttributes(values)}
-                          slug={buildSlug(values)}
-                        />
-                      </div>
-                    </div>
-                  </div>
+                  <MobileAddToCart
+                    activeDiscount={activeDiscount}
+                    displayPrice={displayPrice}
+                    originalPrice={originalPrice}
+                    discountValue={discountValue}
+                    product={product}
+                    selectedSize={selectedSize}
+                    selectedAttributes={buildAttributes(values)}
+                    slug={buildSlug(values)}
+                  />
                 </>
               )}
             </Formik>

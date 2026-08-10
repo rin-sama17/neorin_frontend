@@ -4,14 +4,15 @@ import { AnimatePresence } from 'framer-motion';
 import { CartItem } from '@/components/cart/CartItem';
 import { StickySummary } from '@/components/cart/StickySummary';
 import { EmptyState } from '@/components/ui/EmptyState';
-import { useCart } from '@/hooks/useCart';
+import { useCartContext } from '@/context/CartContext';
+import CartSummary from '@/components/cart/CartSummary';
 
 export default function CartPage() {
-  const { cart, isLoading } = useCart();
+  const { cart, isLoading } = useCartContext();
 
   if (isLoading) return <div className='animate-pulse'>...</div>;
 
-  if (!cart?.items?.length) {
+  if (!cart?.items?.length && !isLoading) {
     return (
       <EmptyState
         icon={<ShoppingCart className='h-7 w-7' />}
@@ -31,7 +32,7 @@ export default function CartPage() {
           {cart.items.length} کالا در سبد خرید شما
         </p>
       </div>
-      <div className='grid gap-6 lg:grid-cols-[1fr_360px]'>
+      <div className='grid gap-6 lg:grid-cols-[1fr_360px] min-h-screen'>
         <div className='space-y-4'>
           <AnimatePresence mode='popLayout'>
             {cart.items.map((item) => (
@@ -39,15 +40,7 @@ export default function CartPage() {
             ))}
           </AnimatePresence>
         </div>
-        <StickySummary
-          totals={cart.totals}
-          coupon={cart.coupon}
-          couponError={''}
-          onApplyCoupon={() => {}}
-          onRemoveCoupon={() => {}}
-          checkoutHref='/dashboard/checkout'
-          continueShoppingHref='/products'
-        />
+        <CartSummary cart={cart} />
       </div>
     </div>
   );

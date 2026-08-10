@@ -42,3 +42,7 @@ export async function getWishlist() {
 export async function getCustomProducts() {
   return fetchJson('custom-products');
 }
+
+export async function getHistory() {
+  return fetchJson('panel/history');
+}
