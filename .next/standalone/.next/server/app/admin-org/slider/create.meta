@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin-org/layout,_N_T_/admin-org/slider/layout,_N_T_/admin-org/slider/create/layout,_N_T_/admin-org/slider/create/page,_N_T_/admin-org/slider/create"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin-org/slider/create/__PAGE__",
+    "/admin-org/slider/create",
+    "/admin-org/slider",
+    "/admin-org",
+    "/_index",
+    "/_head"
+  ]
+}

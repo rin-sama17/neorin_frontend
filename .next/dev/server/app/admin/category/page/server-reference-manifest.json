@@ -1,0 +1,365 @@
+{
+  "node": {
+    "0001388c6a03c9cf9a8eb1b239c0e76a2df6ad9bb4": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCategories",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategories",
+      "filename": "app/admin/services/index.js"
+    },
+    "000726bcf1f44d6144f0942be0462a535da5cef8be": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProducts",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getProducts",
+      "filename": "app/admin/services/index.js"
+    },
+    "001646972fac2f7ec66dea5db09f381cb7eece08c0": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCustomProducts",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCustomProducts",
+      "filename": "app/admin/services/index.js"
+    },
+    "001c9cc0b899b3999560c052bf9ef35963bd251e2d": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSettings",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSettings",
+      "filename": "app/admin/services/index.js"
+    },
+    "001eefb652b9c8ccc29911a9c864d006c0da188b8b": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSliders",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSliders",
+      "filename": "app/admin/services/index.js"
+    },
+    "002d65f2721703ca4d49327eb102367af8d483bd82": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getUsers",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getUsers",
+      "filename": "app/admin/services/index.js"
+    },
+    "003bc73321d38393cca25cf928b1bcc18243037f56": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCalculationProfiles",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCalculationProfiles",
+      "filename": "app/admin/services/index.js"
+    },
+    "00455b41661b69afd23d34ede824d5f3e8cc76b247": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getFabrics",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getFabrics",
+      "filename": "app/admin/services/index.js"
+    },
+    "0054ebeb84c4ce48881f30749f0afcb9370e04901d": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSizes",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSizes",
+      "filename": "app/admin/services/index.js"
+    },
+    "0062e8501a87fbee7a54c9c1eabed583e7330bfa75": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getColors",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getColors",
+      "filename": "app/admin/services/index.js"
+    },
+    "0088babecaf2f3917c495bef3c1d66a247289056db": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getDiscounts",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getDiscounts",
+      "filename": "app/admin/services/index.js"
+    },
+    "009e1880dad7b6ba26e9e697a7960f092afc30058a": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCities",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCities",
+      "filename": "app/admin/services/index.js"
+    },
+    "00afcd42e36bbcf1af70860847c97cb43abb371b17": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCategoryValues",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategoryValues",
+      "filename": "app/admin/services/index.js"
+    },
+    "00b8aff9453ee7ed358e44e7115a14f2cdc7ea87fb": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getRoles",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getRoles",
+      "filename": "app/admin/services/index.js"
+    },
+    "00f20a65237a522ef3cdc03bb2e566a3ea3986961a": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getAttributes",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getAttributes",
+      "filename": "app/admin/services/index.js"
+    },
+    "00f6c888e639cc91156e43dbb1586d5efcd5a662c4": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPages",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getPages",
+      "filename": "app/admin/services/index.js"
+    },
+    "00ff458cf8d0c569dd0fd8f942204e15c29a740ba8": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPermissions",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getPermissions",
+      "filename": "app/admin/services/index.js"
+    },
+    "40015bfbc053d14900a0deb8b32cf24179026dde0e": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCategory",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategory",
+      "filename": "app/admin/services/index.js"
+    },
+    "405faba6aa607a338a3ae2fe77bfa500958524e2b6": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCategoryValue",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategoryValue",
+      "filename": "app/admin/services/index.js"
+    },
+    "4067f0ab8467221ff9db3084298a46938506b61997": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getAttribute",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getAttribute",
+      "filename": "app/admin/services/index.js"
+    },
+    "4081990e77899c5a159f2d44c4fa7f75b6711ffaa5": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getUser",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getUser",
+      "filename": "app/admin/services/index.js"
+    },
+    "408f1f67fc0fe417fac8ebbed1f32d63a601ff6fcf": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProduct",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getProduct",
+      "filename": "app/admin/services/index.js"
+    },
+    "409b296305dd32e582252d4909ef8f906ec071442f": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getFabric",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getFabric",
+      "filename": "app/admin/services/index.js"
+    },
+    "40a1e9bc659cca63d80f5fada2ae4f8f50ae2b00b3": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getRole",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getRole",
+      "filename": "app/admin/services/index.js"
+    },
+    "40afa4c448f93b44d4098cb51b344c594b740a2f9b": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getColor",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getColor",
+      "filename": "app/admin/services/index.js"
+    },
+    "40c2bdcc08472da16a70ca5a17322e8d4650a74fa5": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSize",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSize",
+      "filename": "app/admin/services/index.js"
+    },
+    "40c45642a7f27ce4a87848670d5a386f04d8893ae8": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getDiscount",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getDiscount",
+      "filename": "app/admin/services/index.js"
+    },
+    "40cb1669220552ac1f9d851b170abe2d4cd8060f24": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPage",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getPage",
+      "filename": "app/admin/services/index.js"
+    },
+    "40e9a72ceb509f824b0c7c572de0c17106bd8121d1": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSlider",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSlider",
+      "filename": "app/admin/services/index.js"
+    },
+    "60a299a2f6fe0efca6cfced23c727d2fae50bd7383": {
+      "workers": {
+        "app/admin/category/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/category/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/services/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "fetchJson",
+          "filename": "app/lib/fetchJson.js"
+        }
+      },
+      "exportedName": "fetchJson",
+      "filename": "app/lib/fetchJson.js"
+    }
+  },
+  "edge": {}
+}

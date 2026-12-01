@@ -1,0 +1,43 @@
+# عمومی
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.swp
+
+# وابستگی‌ها
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js
+/out/
+/build/
+next-env.d.ts
+
+# تست
+/coverage
+
+# متغیرهای محیطی
+.env
+.env*.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+
+# لاگ‌های پکیج‌منیجر
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.zip
+.next/dev/cache

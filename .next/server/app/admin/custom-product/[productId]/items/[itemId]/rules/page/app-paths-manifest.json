@@ -1,0 +1,3 @@
+{
+  "/admin/custom-product/[productId]/items/[itemId]/rules/page": "app/admin/custom-product/[productId]/items/[itemId]/rules/page.js"
+}

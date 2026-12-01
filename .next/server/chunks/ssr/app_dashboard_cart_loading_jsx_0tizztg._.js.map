@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../app/dashboard/cart/loading.jsx"],"sourcesContent":["import { CartSkeleton } from '@/components/ui/Skeleton'\n\nexport default function CartLoading() {\n  return <CartSkeleton />\n}\n"],"names":["CartLoading"],"mappings":"qDAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,YAAY,CAAA,CAAA,EACtB"}

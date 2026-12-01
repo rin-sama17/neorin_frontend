@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/orders/layout,_N_T_/orders/failed/layout,_N_T_/orders/failed/page,_N_T_/orders/failed"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/orders/failed/__PAGE__",
+    "/orders/failed",
+    "/orders",
+    "/_index",
+    "/_head"
+  ]
+}

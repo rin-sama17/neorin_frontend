@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin-org/layout,_N_T_/admin-org/color/layout,_N_T_/admin-org/color/create/layout,_N_T_/admin-org/color/create/page,_N_T_/admin-org/color/create"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin-org/color/create/__PAGE__",
+    "/admin-org/color/create",
+    "/admin-org/color",
+    "/admin-org",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "60a299a2f6fe0efca6cfced23c727d2fae50bd7383": {
+      "workers": {
+        "app/dashboard/orders/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/orders/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/lib/fetchJson.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "fetchJson",
+          "filename": "app/lib/fetchJson.js"
+        }
+      },
+      "exportedName": "fetchJson",
+      "filename": "app/lib/fetchJson.js"
+    }
+  },
+  "edge": {}
+}

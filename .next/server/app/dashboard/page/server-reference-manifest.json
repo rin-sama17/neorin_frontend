@@ -1,0 +1,17 @@
+{
+  "node": {
+    "60b710c9777ac0b20d6b66d5ecad890286c2dd9067": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": 13859,
+          "async": false,
+          "exportedName": "fetchJson",
+          "filename": "app/lib/fetchJson.js"
+        }
+      },
+      "exportedName": "fetchJson",
+      "filename": "app/lib/fetchJson.js"
+    }
+  },
+  "edge": {}
+}

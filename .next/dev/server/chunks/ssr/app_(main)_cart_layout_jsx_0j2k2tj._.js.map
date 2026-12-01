@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/MY%20PC/Desktop/neorin_frontend/app/%28main%29/cart/layout.jsx"],"sourcesContent":["\"use client\";\nimport { useAuth } from \"@/(auth)/service/auth\";\nimport { redirect } from \"next/navigation\";\n\nconst AdminLayout = ({ children }) => {\n  const { user } = useAuth();\n  if (user) {\n    redirect(\"/dashboard/cart\");\n  }\n  return (\n    <div className=\"container py-6 min-h-dvh\">\n      <h1 className=\"text-lg font-semibold text-text-primary mb-6\">سبد خرید</h1>\n      <div className=\"  gap-6\">{children}</div>\n    </div>\n  );\n};\n\nexport default AdminLayout;\n"],"names":["AdminLayout","children","user","className"],"mappings":";;;;;AACA;AACA;AAFA;;;;AAIA,MAAMA,cAAc,CAAC,EAAEC,QAAQ,EAAE;IAC/B,MAAM,EAAEC,IAAI,EAAE,GAAG,IAAA,6IAAO;IACxB,IAAIA,MAAM;QACR,IAAA,8IAAQ,EAAC;IACX;IACA,qBACE,8OAAC;QAAIC,WAAU;;0BACb,8OAAC;gBAAGA,WAAU;0BAA+C;;;;;;0BAC7D,8OAAC;gBAAIA,WAAU;0BAAWF;;;;;;;;;;;;AAGhC;uCAEeD"}}]
+}

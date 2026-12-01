@@ -1,0 +1,35 @@
+/* [project]/app/vazirmatn_29c640b4.module.css [app-client] (css) */
+@font-face {
+  font-family: vazirmatn;
+  src: url("../media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: vazirmatn;
+  src: url("../media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: vazirmatn Fallback;
+  src: local(Arial);
+  ascent-override: 101.52%;
+  descent-override: 53.18%;
+  line-gap-override: 0.0%;
+  size-adjust: 101.0%;
+}
+
+.vazirmatn_29c640b4-module__f5kt2G__className {
+  font-family: vazirmatn, vazirmatn Fallback;
+}
+
+.vazirmatn_29c640b4-module__f5kt2G__variable {
+  --font-vazirmatn: "vazirmatn", "vazirmatn Fallback";
+}
+
+/*# sourceMappingURL=app_vazirmatn_29c640b4_module_css_1igg3k2._.single.css.map*/

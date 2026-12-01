@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/MY%20PC/Desktop/neorin_frontend/app/dashboard/cart/loading.jsx"],"sourcesContent":["import { CartSkeleton } from '@/components/ui/Skeleton'\n\nexport default function CartLoading() {\n  return <CartSkeleton />\n}\n"],"names":["CartLoading"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBAAO,8OAAC,oJAAY;;;;;AACtB"}}]
+}

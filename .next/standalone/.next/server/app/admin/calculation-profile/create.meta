@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/calculation-profile/layout,_N_T_/admin/calculation-profile/create/layout,_N_T_/admin/calculation-profile/create/page,_N_T_/admin/calculation-profile/create"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/calculation-profile/create/__PAGE__",
+    "/admin/calculation-profile/create",
+    "/admin/calculation-profile",
+    "/admin",
+    "/_index",
+    "/_head"
+  ]
+}

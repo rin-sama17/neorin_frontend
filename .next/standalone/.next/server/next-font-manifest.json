@@ -1,0 +1,455 @@
+{
+  "app": {
+    "[project]/app/(auth)/login/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(auth)/login/pwd/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/cart/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/categories/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/order/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/order/pillow/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/products/[...slug]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/products/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/success-payment/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/_not-found/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category-attribute/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category-attribute/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category-attribute/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category-value/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category-value/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category-value/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/category/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/color/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/color/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/color/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/discount/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/discount/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/discount/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/fabric/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/fabric/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/fabric/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/pages/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/pages/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/pages/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/product/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/product/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/product/gallery/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/product/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/setting/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/size/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/size/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/size/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/slider/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/slider/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/slider/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/users/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin-org/users/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/calculation-profile/[profileId]/formulas/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/calculation-profile/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/calculation-profile/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/calculation-profile/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category-attribute/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category-attribute/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category-attribute/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category-value/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category-value/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category-value/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/category/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/color/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/color/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/color/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/custom-product/[productId]/items/[itemId]/config/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/custom-product/[productId]/items/[itemId]/rules/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/custom-product/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/custom-product/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/custom-product/items/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/custom-product/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/discount/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/discount/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/discount/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/fabric/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/fabric/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/fabric/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/pages/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/pages/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/pages/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/product/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/product/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/product/gallery/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/product/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/roles/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/roles/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/roles/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/setting/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/size/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/size/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/size/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/slider/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/slider/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/slider/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/users/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/admin/users/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/custom-products/[slug]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/custom-products/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/address/@modal/(.)create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/address/@modal/(.)edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/address/create/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/address/edit/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/address/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/cart/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/checkout/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/history/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/orders/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/orders/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/dashboard/wishlist/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/orders/[id]/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/orders/[id]/success/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/orders/failed/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/orders/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
