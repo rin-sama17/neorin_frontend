@@ -114,7 +114,7 @@ export default function NavCategory({ categories }) {
       dir="rtl"
       onMouseEnter={handleEnter}
       onMouseLeave={handleLeave}
-      className="relative"
+      className="relative hidden md:block"
     >
       <Link
         aria-haspopup="true"

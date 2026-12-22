@@ -1,42 +1,6 @@
 {
   "node": {
-    "000e1c7d99fe4f92e118386c11415b1b5111541555": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getCities",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getCities",
-      "filename": "app/services/index.js"
-    },
-    "0016b20b008324be06830a206fda272d5f631840cc": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getCustomProducts",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getCustomProducts",
-      "filename": "app/services/index.js"
-    },
-    "004198417135e4dfc91a7164aa59c54ce180a0a7c8": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getFabrics",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getFabrics",
-      "filename": "app/services/index.js"
-    },
-    "006c9082c48a2b1665307f9811182a9f961209e27f": {
+    "000a1aa3e9ab491d33390f3074f319dd74b77937a4": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -48,55 +12,19 @@
       "exportedName": "getSliders",
       "filename": "app/services/index.js"
     },
-    "007955f51bed0a012c5d1b998019f63ad002c88207": {
+    "00277d7ee9f8d32e8e2a1599a52dc503df14ccd343": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
           "async": false,
-          "exportedName": "getHistory",
+          "exportedName": "getCustomProducts",
           "filename": "app/services/index.js"
         }
       },
-      "exportedName": "getHistory",
+      "exportedName": "getCustomProducts",
       "filename": "app/services/index.js"
     },
-    "008a6e4cdef3d0c338435d0f68648cdea0fe52e8b2": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getCategories",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getCategories",
-      "filename": "app/services/index.js"
-    },
-    "009091821dd20d84b7a6a4745a99821d1fbe2b6fb3": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getProducts",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getProducts",
-      "filename": "app/services/index.js"
-    },
-    "00bbb92ea01fd29d020cfeeb5401d15afc9d90cf01": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getWishlistIds",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getWishlistIds",
-      "filename": "app/services/index.js"
-    },
-    "00bcd65804f5a40f7be2b2f11cad20aa801f89e51a": {
+    "003e992453f4d12a293039b13416caf7fd38e7f1dc": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -108,7 +36,19 @@
       "exportedName": "getMe",
       "filename": "app/services/index.js"
     },
-    "00d26105185c80d51b3c23e20e6ab6f53c6abb0a48": {
+    "0062bff479e25a67633fefc7f1dd45f04bf342d0c9": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getCities",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getCities",
+      "filename": "app/services/index.js"
+    },
+    "0079c430a88e780e31d11f79c83aaf5c27d4ebb3cb": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -120,7 +60,7 @@
       "exportedName": "getWishlist",
       "filename": "app/services/index.js"
     },
-    "00dd14f1e1e14ded536be5621fd579866a7c1f737d": {
+    "0081e29648237cec1f4ff1b671b06d46bc49fdea83": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -132,7 +72,55 @@
       "exportedName": "getPages",
       "filename": "app/services/index.js"
     },
-    "00f2f988a80238e3b4226e434a9a67e2b598e2f68d": {
+    "00a926fc8d511feaa4589f337efbe7a20c53648648": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getProducts",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getProducts",
+      "filename": "app/services/index.js"
+    },
+    "00b55480218a5371eaddce11c1e135a9b59e179ab2": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getHistory",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getHistory",
+      "filename": "app/services/index.js"
+    },
+    "00ce4f79b5979ef764270b9cb4e7dbf10cd1809829": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getWishlistIds",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getWishlistIds",
+      "filename": "app/services/index.js"
+    },
+    "00e3c390037c5d281fde2d1e633004ab198e95f2db": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getCategories",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getCategories",
+      "filename": "app/services/index.js"
+    },
+    "00eed5597dfccad5b3a7e3d8a9609565fe313efc25": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -144,7 +132,19 @@
       "exportedName": "getAddresses",
       "filename": "app/services/index.js"
     },
-    "401dc0929fa2f7924409cdd5a960dffd34810d3084": {
+    "00f3fbbb755b392d51d2784f138b229363d83ec3c9": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getFabrics",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getFabrics",
+      "filename": "app/services/index.js"
+    },
+    "40339b21405efaf78d25ca67ea44230efbeb2f7fed": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -156,19 +156,7 @@
       "exportedName": "getCity",
       "filename": "app/services/index.js"
     },
-    "405a2fbe8f1b5fd1f10b397f526f052e25c9577b7e": {
-      "workers": {
-        "app/(main)/order/pillow/page": {
-          "moduleId": 90354,
-          "async": false,
-          "exportedName": "getProduct",
-          "filename": "app/services/index.js"
-        }
-      },
-      "exportedName": "getProduct",
-      "filename": "app/services/index.js"
-    },
-    "4089d34421ca1a98f38f695f8a76a0ceed50df5994": {
+    "4054bc0b8d04c22cb8206c47e6ad03f41aa390b74c": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,
@@ -180,7 +168,19 @@
       "exportedName": "getAddress",
       "filename": "app/services/index.js"
     },
-    "60b710c9777ac0b20d6b66d5ecad890286c2dd9067": {
+    "40ffab86a0519f1f6f1ef89ca46f66a1a64a0a1877": {
+      "workers": {
+        "app/(main)/order/pillow/page": {
+          "moduleId": 90354,
+          "async": false,
+          "exportedName": "getProduct",
+          "filename": "app/services/index.js"
+        }
+      },
+      "exportedName": "getProduct",
+      "filename": "app/services/index.js"
+    },
+    "6074caca58ce8accd611e8c511de99188436601008": {
       "workers": {
         "app/(main)/order/pillow/page": {
           "moduleId": 90354,

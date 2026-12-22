@@ -13,7 +13,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
 ;
 ;
-const BASE_URL = (("TURBOPACK compile-time value", "https://api.khabine.ir") ?? "").replace(/\/+$/, "");
+const BASE_URL = (("TURBOPACK compile-time value", "http://localhost:8000") ?? "").replace(/\/+$/, "");
 const isLocalHost = (url)=>{
     try {
         const { hostname } = new URL(url);

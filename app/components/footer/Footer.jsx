@@ -1,14 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const EMAIL = "support@khabineh.ir"; // آدرس واقعی خودت رو بذار
-const PHONE_DISPLAY = "۰۲۱-۱۲۳۴۵۶۷۸";
-const PHONE_HREF = "+9232585990";
+const EMAIL = "support@khabineh.ir";
+const PHONE_HREF = "09232585990";
 
 const quickLinks = [
   { href: "/products", label: "محصولات" },
-  { href: "/order", label: "سفارش اختصاصی" },
-  { href: "/dashboard", label: "حساب کاربری" },
+  { label: "دسته بندی ها", href: "/categories" },
+  { label: "درباره ما", href: "/about-us" },
 ];
 
 const linkClass =

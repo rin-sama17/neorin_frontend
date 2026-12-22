@@ -1,3 +1,0 @@
-module.exports=[72020,a=>{"use strict";var b=a.i(7997);a.i(717),a.s(["default",0,()=>(0,b.jsx)("div",{className:"grid md:grid-cols-2 lg:grid-cols-3 gap-6",children:Array.from({length:3}).map((a,c)=>(0,b.jsxs)("div",{className:"bg-white rounded-2xl shadow-card p-6 animate-pulse",children:[(0,b.jsx)("div",{className:"w-12 h-12 rounded-xl bg-slate-200 mb-4"}),(0,b.jsx)("div",{className:"h-5 w-32 bg-slate-200 rounded mb-2"}),(0,b.jsx)("div",{className:"h-4 w-full bg-slate-200 rounded mb-4"}),(0,b.jsx)("div",{className:"h-4 w-24 bg-slate-200 rounded"})]},c))})])},10858,a=>{a.n(a.i(72020))}];
-
-//# sourceMappingURL=app_custom-products_loading_15xlcqm.js.map

@@ -9,6 +9,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/thumbs";
 import ShowImage from "@/common/image/ShowImage";
+import PinchZoomImage from "./PinchZoomImage";
 
 const MAX_THUMBS = 4;
 
@@ -102,7 +103,6 @@ const GallerySlider = ({
                 zoomSrc={fullSrc(img.large)}
                 zoomType="hover"
                 zoomScale={1}
-                fullscreenOnMobile
                 zoomPreload
                 width={800}
                 height={600}
@@ -123,6 +123,31 @@ const GallerySlider = ({
           {images.length}
         </button>
       </Swiper>
+      {/* <Swiper
+        modules={[Navigation, Keyboard, Thumbs]}
+        navigation
+        keyboard
+        dir="rtl"
+        initialSlide={startIndex}
+        slidesPerView={1}
+        allowTouchMove={false}
+        thumbs={{
+          swiper: modalThumbs && !modalThumbs.destroyed ? modalThumbs : null,
+        }}
+        className="h-full w-full"
+      >
+        {images.map((img, index) => (
+          <SwiperSlide key={img.id}>
+            <div className="flex h-full w-full items-center justify-center">
+              <PinchZoomImage
+                key={img.id}
+                src={fullSrc(img.large)}
+                alt={`${slug}-full-${index}`}
+              />
+            </div>
+          </SwiperSlide>
+        ))}
+      </Swiper> */}
 
       {/* تصاویر کوچک: حداکثر ۴ تا + دکمه‌ی همه موارد */}
       {images.length > 1 && (

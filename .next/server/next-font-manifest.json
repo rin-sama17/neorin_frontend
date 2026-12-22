@@ -8,11 +8,19 @@
       "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
       "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
     ],
+    "[project]/app/(main)/about-us/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
     "[project]/app/(main)/cart/page": [
       "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
       "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
     ],
     "[project]/app/(main)/categories/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
+    "[project]/app/(main)/contact-us/page": [
       "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
       "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
     ],
@@ -28,15 +36,15 @@
       "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
       "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
     ],
+    "[project]/app/(main)/payment-status/page": [
+      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
+      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
+    ],
     "[project]/app/(main)/products/[...slug]/page": [
       "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
       "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
     ],
     "[project]/app/(main)/products/page": [
-      "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
-      "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
-    ],
-    "[project]/app/(main)/success-payment/page": [
       "static/media/Vazirmatn_Regular-s.p.0dcb8kz605k8s.woff2",
       "static/media/Vazirmatn_Bold-s.p.3_l2lbvbvgs-_.woff2"
     ],

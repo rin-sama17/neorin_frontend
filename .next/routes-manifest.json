@@ -374,6 +374,12 @@
       "namedRegex": "^/_not\\-found(?:/)?$"
     },
     {
+      "page": "/about-us",
+      "regex": "^/about\\-us(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about\\-us(?:/)?$"
+    },
+    {
       "page": "/admin",
       "regex": "^/admin(?:/)?$",
       "routeKeys": {},
@@ -698,6 +704,12 @@
       "namedRegex": "^/categories(?:/)?$"
     },
     {
+      "page": "/contact-us",
+      "regex": "^/contact\\-us(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact\\-us(?:/)?$"
+    },
+    {
       "page": "/custom-products",
       "regex": "^/custom\\-products(?:/)?$",
       "routeKeys": {},
@@ -800,16 +812,16 @@
       "namedRegex": "^/orders/failed(?:/)?$"
     },
     {
+      "page": "/payment-status",
+      "regex": "^/payment\\-status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/payment\\-status(?:/)?$"
+    },
+    {
       "page": "/products",
       "regex": "^/products(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/products(?:/)?$"
-    },
-    {
-      "page": "/success-payment",
-      "regex": "^/success\\-payment(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/success\\-payment(?:/)?$"
     }
   ],
   "dataRoutes": [],

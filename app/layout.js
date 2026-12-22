@@ -30,7 +30,7 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="stylesheet" href="/font-awesome-7.2.0/css/all.css" />
       </head>
-      <body className="bg-primary/5 font-[Vazirmatn] antialiased">
+      <body className="bg-primary/5 font-[Vazirmatn] antialiased min-h-dvh">
         <CartProvider>
           {children}
           <Toaster

@@ -13,6 +13,7 @@ const Navbar = async () => {
       <div className="container">
         <div className="flex items-center justify-between h-16">
           <div className="flex relative items-center gap-8">
+            <MobileMenu />
             <Link href="/" className="flex items-center gap-2 shrink-0">
               <h1 className="text-xl font-bold text-primary tracking-tight">
                 خوابینه
@@ -23,8 +24,6 @@ const Navbar = async () => {
           </div>
 
           <NavSearch />
-
-          <MobileMenu />
         </div>
       </div>
     </NavContainer>

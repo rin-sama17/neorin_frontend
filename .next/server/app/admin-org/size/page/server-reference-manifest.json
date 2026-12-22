@@ -1,42 +1,6 @@
 {
   "node": {
-    "001076906a0b42025fa4a892aee20c548674ca0b6e": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getProducts",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getProducts",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "0010dd5731f575e0e0e8167e4cd97da2d201119d02": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getFabrics",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getFabrics",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "002d64b0a7470388da9228c2976fa450145c78073c": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getColors",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getColors",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "00317c7a7947da3de18ac245b686c16c13abb77cf5": {
+    "0032b78dac9a9695f42ab6ff90620149168ebdc908": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -48,79 +12,7 @@
       "exportedName": "getCities",
       "filename": "app/admin-org/services/index.js"
     },
-    "00433da2fbc17cfc8e8615a79c8621fc6b10480b3f": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getCategories",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getCategories",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "005dade889bfb88d4093723804cc746b068b9d66a0": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getPages",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getPages",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "007b754ce81d3bdcf5723f5b7710e7e585d0e19127": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getUsers",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getUsers",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "009e6d72fbf37c29db6e2531ddd6aa09162804086c": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getAttributes",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getAttributes",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "00a97f5261644e7c1cf3201ef1c79927f58e8d2d80": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getSizes",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getSizes",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "00ab1d4970db09a4b36f7eb5e5dc971efab30903d9": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getDiscounts",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getDiscounts",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "00e5d35db1c37df81456eea3b3d91759e48fe6e078": {
+    "003a6499a9260d78c78c844091d8342268c6822e74": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -132,7 +24,103 @@
       "exportedName": "getCategoryValues",
       "filename": "app/admin-org/services/index.js"
     },
-    "00f090bd727a2713a77862e67b5a1add9c33911798": {
+    "006c5da4028f78ea5c5e899f27638d0b4b22aee3da": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getDiscounts",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getDiscounts",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "008bde15c0af586daff178c67bec35e12eeb7b630a": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getPages",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getPages",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "008c2b1166936a9282f3c046adbe2a5bf6318a3cb7": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getFabrics",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getFabrics",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "009d598143cacad3b7e17826bea7b1dbc8bc75eb2d": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getUsers",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getUsers",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "00a7aca15be605c331763d645d3cc5d6aa83c1caf1": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getAttributes",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getAttributes",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "00a8b911342b205bbb912f368fc96e16e81d7ff9ee": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getColors",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getColors",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "00b22d9b3c6d73a76626072041706924f086e02713": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getProducts",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getProducts",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "00c646a4c00247bb8508f49a9e40a7b07a19f2f4aa": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getSizes",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getSizes",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "00ecf50e6a71979f1f4e6779a61db7fccd8d115f6b": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -144,91 +132,31 @@
       "exportedName": "getSliders",
       "filename": "app/admin-org/services/index.js"
     },
-    "402d20b8d75052cb3d822977a70ce1b9cece9b0e4f": {
+    "00f4f00584db3c334091a923e04ef5d0522e4561b6": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
           "async": false,
-          "exportedName": "getSize",
+          "exportedName": "getCategories",
           "filename": "app/admin-org/services/index.js"
         }
       },
-      "exportedName": "getSize",
+      "exportedName": "getCategories",
       "filename": "app/admin-org/services/index.js"
     },
-    "403d11c3f79f3446a5fc0b5548aa425bc7b880e4ba": {
+    "401b2842ff1fe2bd37944d382b13e54cbe2e339832": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
           "async": false,
-          "exportedName": "getDiscount",
+          "exportedName": "getProduct",
           "filename": "app/admin-org/services/index.js"
         }
       },
-      "exportedName": "getDiscount",
+      "exportedName": "getProduct",
       "filename": "app/admin-org/services/index.js"
     },
-    "404e2f9acc72d2bb272a1e8a2909842620e7e002d1": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getCategoryValue",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getCategoryValue",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "4054c5c64100a23707736f6c9303a0302c6c837e29": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "fetchJson",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "fetchJson",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "4073862dd4c54803c859a738b31b9b0362f7d4959b": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getCategory",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getCategory",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "40769906745225b558f575498eb60aed1db955bbb7": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getSlider",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getSlider",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "408eb36e1842f0fd38abfae81d2602c98a66191324": {
-      "workers": {
-        "app/admin-org/size/page": {
-          "moduleId": 55196,
-          "async": false,
-          "exportedName": "getPage",
-          "filename": "app/admin-org/services/index.js"
-        }
-      },
-      "exportedName": "getPage",
-      "filename": "app/admin-org/services/index.js"
-    },
-    "408f52af4b0f2319c3933fa2986a3265debdfe9a2a": {
+    "4023e6003742b6f93987aa90b55fe3ac65e886084f": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -240,7 +168,7 @@
       "exportedName": "getFabric",
       "filename": "app/admin-org/services/index.js"
     },
-    "4096f528a0fef4235c565815695c29d69042d82362": {
+    "404cd8af6345cdae3d42f41f2ee54c19046892bdee": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -252,7 +180,7 @@
       "exportedName": "getColor",
       "filename": "app/admin-org/services/index.js"
     },
-    "40cd151e1503dcd1791b42cecca7dc01cbf6005a0b": {
+    "406b1b92478efc819e41283a118b7d7e14dcc51509": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -264,7 +192,79 @@
       "exportedName": "getAttribute",
       "filename": "app/admin-org/services/index.js"
     },
-    "40da100eeed699352b6e43f646f533a8f9528a69b2": {
+    "4071bb0a34fe26808ba937483e1293544590b5a7b8": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getSlider",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getSlider",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "40757197e9ab40bbe5ed3e896c9f41666d5ce4a3bf": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getCategory",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getCategory",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "408845609bc065281a2be411e9bcd4e3b20e6b4910": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getSize",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getSize",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "4090376f2b2b169c60a14619ee0d0a1f9026f475eb": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getPage",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getPage",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "40ba0bad7435d47c9ce4179d8af1cb52ab016b9af9": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "getCategoryValue",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "getCategoryValue",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "40cfe84bbc9d295f2986e42913cf7f12367ad042d2": {
+      "workers": {
+        "app/admin-org/size/page": {
+          "moduleId": 55196,
+          "async": false,
+          "exportedName": "fetchJson",
+          "filename": "app/admin-org/services/index.js"
+        }
+      },
+      "exportedName": "fetchJson",
+      "filename": "app/admin-org/services/index.js"
+    },
+    "40d358baeb0d78a9913cfde35b5212028d222396a0": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
@@ -276,16 +276,16 @@
       "exportedName": "getUser",
       "filename": "app/admin-org/services/index.js"
     },
-    "40e16d39052bd48133c91160ae0cef96ff591b83b9": {
+    "40e241003b2e89cb2dee60ea2c77f21bbd77d0b368": {
       "workers": {
         "app/admin-org/size/page": {
           "moduleId": 55196,
           "async": false,
-          "exportedName": "getProduct",
+          "exportedName": "getDiscount",
           "filename": "app/admin-org/services/index.js"
         }
       },
-      "exportedName": "getProduct",
+      "exportedName": "getDiscount",
       "filename": "app/admin-org/services/index.js"
     }
   },

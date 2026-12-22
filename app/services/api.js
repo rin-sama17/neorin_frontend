@@ -1,5 +1,5 @@
 import axios from "@/lib/axios";
-import toast from "react-hot-toast";
+import { fetchJson } from "@/lib/fetchJson";
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_BACKEND_URL;
 
@@ -64,7 +64,9 @@ export async function getFilters() {
     };
   return res.json();
 }
-
+export async function getPaymentByAuthority(authority) {
+  return fetchJson(`payment/authority/${authority}`);
+}
 const csrf = () => axios.get("/sanctum/csrf-cookie");
 export async function toggleWishlist(productId) {
   await csrf();

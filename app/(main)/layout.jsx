@@ -9,7 +9,7 @@ export default function StoreLayout({ children }) {
       <TopBar />
 
       <Navbar />
-      <main>{children}</main>
+      <main className="min-h-dvh">{children}</main>
 
       <Footer />
       <MobileNav />

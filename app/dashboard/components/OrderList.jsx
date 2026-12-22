@@ -44,12 +44,12 @@ const ORDER_STATUS_MAP = {
     bg: "bg-rose-50",
   },
 };
-
 const FILTER_TABS = [
   { value: "all", label: "همه" },
-  { value: "unpaid", label: "در انتظار پرداخت" },
-  { value: "pending", label: "در انتظار بررسی" },
-  { value: "paid", label: "در حال آماده‌سازی" },
+  { value: "pending", label: "در انتظار پرداخت" },
+  { value: "paid", label: "پرداخت شده" },
+  { value: "processing", label: "در حال پردازش" },
+  { value: "packed", label: "بسته‌بندی شده" },
   { value: "shipped", label: "ارسال شده" },
   { value: "delivered", label: "تحویل داده شده" },
   { value: "cancelled", label: "لغو شده" },

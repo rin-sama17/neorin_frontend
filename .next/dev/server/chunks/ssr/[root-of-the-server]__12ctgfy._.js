@@ -606,18 +606,32 @@ __turbopack_context__.s([
     ()=>VerticalSliderSection
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.react-server.js [app-rsc] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$left$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowLeft$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/arrow-left.mjs [app-rsc] (ecmascript) <export default as ArrowLeft>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$scissors$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Scissors$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/scissors.mjs [app-rsc] (ecmascript) <export default as Scissors>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$services$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/services/index.js [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/home/slider/vertical-slider/VerticalSlider.jsx [app-rsc] (ecmascript)");
 ;
 ;
 ;
+;
+;
 const COLUMNS = 3;
 const MIN_PER_COLUMN = 4;
-function getFabricImageUrl(path) {
-    if (!path) return null;
-    const base = ("TURBOPACK compile-time value", "https://api.khabine.ir");
-    return `${base}/${path.replace(/\\/g, "/")}`;
-}
+const highlights = [
+    {
+        value: "+۱۰۰۰",
+        label: "طرح و پارچه"
+    },
+    {
+        value: "اختصاصی",
+        label: "دوخت به اندازه‌ی شما"
+    },
+    {
+        value: "آنلاین",
+        label: "انتخاب و سفارش آسان"
+    }
+];
 function toCard(fabric) {
     return {
         id: fabric.id,
@@ -645,87 +659,201 @@ function splitIntoColumns(cards) {
     });
 }
 async function VerticalSliderSection() {
-    const res = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$services$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getFabrics"])();
-    const cards = (res?.data ?? []).map(toCard);
-    const [col1, col2, col3] = splitIntoColumns(cards);
+    // خطای API نباید کل صفحه‌ی اصلی را از کار بیندازد
+    const res = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$services$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getFabrics"])().catch(()=>null);
+    const columns = splitIntoColumns((res?.data ?? []).map(toCard));
+    const [col1, col2, col3] = columns;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "relative min-h-[60vh] md:min-h-dvh grid lg:grid-cols-2 items-center justify-center overflow-hidden py-12 md:py-16 px-4 bg-slate-900 text-white",
+        dir: "rtl",
+        className: "relative isolate overflow-hidden bg-[#121640] px-4 py-12 text-white sm:px-6 md:py-16 lg:px-10",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex flex-col z-10 mb-8 lg:mb-0",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                        className: "text-4xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6",
-                        children: "خوابینه"
-                    }, void 0, false, {
-                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-                        lineNumber: 49,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "text-base md:text-lg text-slate-400 mb-8 max-w-md leading-7",
-                        children: "خرید راحت از کالای خواب لوکس با تنوع بیش از هزار پارچه مختلف"
-                    }, void 0, false, {
-                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-                        lineNumber: 52,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                        href: "/order",
-                        className: "btn btn-secondary w-fit text-white bg-white/10 hover:bg-white/20",
-                        children: "سفارش اختصاصی"
-                    }, void 0, false, {
-                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-                        lineNumber: 55,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
+                "aria-hidden": "true",
+                className: "pointer-events-none absolute -right-32 -top-32 -z-10 h-96 w-96 rounded-full bg-[#F5820A]/20 blur-3xl"
+            }, void 0, false, {
                 fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-                lineNumber: 48,
+                lineNumber: 55,
                 columnNumber: 7
             }, this),
-            col1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                dir: "ltr",
-                className: "relative flex gap-1.5 h-[50vh] md:h-[70vh] lg:h-[80vh] w-full max-w-xl skew-x-[-8deg]",
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                "aria-hidden": "true",
+                className: "pointer-events-none absolute -bottom-40 left-1/4 -z-10 h-[28rem] w-[28rem] rounded-full bg-indigo-500/20 blur-3xl"
+            }, void 0, false, {
+                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                lineNumber: 59,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: `mx-auto grid max-w-7xl items-center gap-12 lg:min-h-[80vh] ${col1 ? "lg:grid-cols-2" : ""}`,
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                        cards: col1,
-                        duration: 20,
-                        direction: "up"
-                    }, void 0, false, {
-                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-                        lineNumber: 68,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                        cards: col2,
-                        duration: 15,
-                        direction: "down"
-                    }, void 0, false, {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "text-center lg:text-right",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs text-[#FFE8CC] md:text-sm",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$scissors$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Scissors$3e$__["Scissors"], {
+                                        size: 16,
+                                        className: "text-[#F5820A]"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                        lineNumber: 71,
+                                        columnNumber: 13
+                                    }, this),
+                                    "کالای خواب و منسوجات سفارشی"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 70,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                                className: "text-4xl font-bold leading-snug md:text-5xl md:leading-snug xl:text-6xl xl:leading-snug",
+                                children: [
+                                    "خوابینه؛",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "block text-[#F5820A]",
+                                        children: "خانه‌ی خواب آرام"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                        lineNumber: 77,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 75,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "mx-auto mt-5 max-w-xl text-sm leading-8 text-slate-300 md:text-base md:leading-9 lg:mx-0",
+                                children: "هر روزِ خوب از یک خواب خوب شروع می‌شود. از میان بیش از هزار پارچه انتخاب کنید؛ با لطافتی که حس می‌کنید، دوختی که می‌ماند و طرحی که اتاق خوابتان را دوست‌داشتنی‌تر می‌کند."
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 80,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "/products",
+                                        className: "flex h-12 items-center justify-center gap-2 rounded-xl bg-[#F5820A] px-7 text-sm font-bold text-[#121640] transition hover:bg-[#ff9a2e]",
+                                        children: [
+                                            "مشاهده محصولات",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$left$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowLeft$3e$__["ArrowLeft"], {
+                                                size: 18
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                                lineNumber: 92,
+                                                columnNumber: 15
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                        lineNumber: 87,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "/about-us",
+                                        className: "flex h-12 items-center justify-center rounded-xl border border-white/20 bg-white/5 px-7 text-sm font-semibold transition hover:bg-white/15",
+                                        children: "سفارش اختصاصی"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                        lineNumber: 94,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 86,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("dl", {
+                                className: "mt-10 grid grid-cols-3 gap-3 border-t border-white/10 pt-6",
+                                children: highlights.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex flex-col-reverse gap-1",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("dt", {
+                                                className: "text-[11px] leading-5 text-slate-400 md:text-xs",
+                                                children: item.label
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                                lineNumber: 105,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("dd", {
+                                                className: "text-lg font-bold md:text-2xl",
+                                                children: item.value
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                                lineNumber: 108,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, item.label, true, {
+                                        fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                        lineNumber: 104,
+                                        columnNumber: 15
+                                    }, this))
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 102,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
                         fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
                         lineNumber: 69,
-                        columnNumber: 11
+                        columnNumber: 9
                     }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                        cards: col3,
-                        duration: 25,
-                        direction: "up"
-                    }, void 0, false, {
+                    col1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        dir: "ltr",
+                        className: "relative mx-auto flex h-[50vh] w-full max-w-xl skew-x-[-8deg] gap-2 overflow-hidden px-2 [mask-image:linear-gradient(to_bottom,transparent,black_12%,black_88%,transparent)] md:h-[65vh] lg:h-[80vh]",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                cards: col1,
+                                duration: 20,
+                                direction: "up"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 119,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                cards: col2,
+                                duration: 15,
+                                direction: "down"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 120,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$home$2f$slider$2f$vertical$2d$slider$2f$VerticalSlider$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                cards: col3,
+                                duration: 25,
+                                direction: "up"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
+                                lineNumber: 121,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
                         fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-                        lineNumber: 70,
+                        lineNumber: 115,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
                 lineNumber: 64,
-                columnNumber: 9
+                columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/components/home/slider/vertical-slider/VerticalSliderSection.jsx",
-        lineNumber: 47,
+        lineNumber: 50,
         columnNumber: 5
     }, this);
 }

@@ -1,14 +1,16 @@
+import Link from "next/link";
+import { ArrowLeft, Scissors } from "lucide-react";
 import { getFabrics } from "@/services";
 import VerticalSlider from "./VerticalSlider";
 
 const COLUMNS = 3;
 const MIN_PER_COLUMN = 4;
 
-function getFabricImageUrl(path) {
-  if (!path) return null;
-  const base = process.env.NEXT_PUBLIC_IMAGE_URL;
-  return `${base}/${path.replace(/\\/g, "/")}`;
-}
+const highlights = [
+  { value: "+۱۰۰۰", label: "طرح و پارچه" },
+  { value: "اختصاصی", label: "دوخت به اندازه‌ی شما" },
+  { value: "آنلاین", label: "انتخاب و سفارش آسان" },
+];
 
 function toCard(fabric) {
   return {
@@ -39,37 +41,87 @@ function splitIntoColumns(cards) {
 }
 
 export default async function VerticalSliderSection() {
-  const res = await getFabrics();
-  const cards = (res?.data ?? []).map(toCard);
-  const [col1, col2, col3] = splitIntoColumns(cards);
+  // خطای API نباید کل صفحه‌ی اصلی را از کار بیندازد
+  const res = await getFabrics().catch(() => null);
+  const columns = splitIntoColumns((res?.data ?? []).map(toCard));
+  const [col1, col2, col3] = columns;
 
   return (
-    <section className="relative min-h-[60vh] md:min-h-dvh grid lg:grid-cols-2 items-center justify-center overflow-hidden py-12 md:py-16 px-4 bg-slate-900 text-white">
-      <div className="flex flex-col z-10 mb-8 lg:mb-0">
-        <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6">
-          خوابینه
-        </h2>
-        <p className="text-base md:text-lg text-slate-400 mb-8 max-w-md leading-7">
-          خرید راحت از کالای خواب لوکس با تنوع بیش از هزار پارچه مختلف
-        </p>
-        <a
-          href="/order"
-          className="btn btn-secondary w-fit text-white bg-white/10 hover:bg-white/20"
-        >
-          سفارش اختصاصی
-        </a>
-      </div>
+    <section
+      dir="rtl"
+      className="relative isolate overflow-hidden bg-[#121640] px-4 py-12 text-white sm:px-6 md:py-16 lg:px-10"
+    >
+      {/* هاله‌های نور پس‌زمینه */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-32 -top-32 -z-10 h-96 w-96 rounded-full bg-[#F5820A]/20 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-40 left-1/4 -z-10 h-[28rem] w-[28rem] rounded-full bg-indigo-500/20 blur-3xl"
+      />
 
-      {col1 && (
-        <div
-          dir="ltr"
-          className="relative flex gap-1.5 h-[50vh] md:h-[70vh] lg:h-[80vh] w-full max-w-xl skew-x-[-8deg]"
-        >
-          <VerticalSlider cards={col1} duration={20} direction="up" />
-          <VerticalSlider cards={col2} duration={15} direction="down" />
-          <VerticalSlider cards={col3} duration={25} direction="up" />
+      <div
+        className={`mx-auto grid max-w-7xl items-center gap-12 lg:min-h-[80vh] ${
+          col1 ? "lg:grid-cols-2" : ""
+        }`}
+      >
+        <div className="text-center lg:text-right">
+          <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs text-[#FFE8CC] md:text-sm">
+            <Scissors size={16} className="text-[#F5820A]" />
+            کالای خواب و منسوجات سفارشی
+          </p>
+
+          <h1 className="text-4xl font-bold leading-snug md:text-5xl md:leading-snug xl:text-6xl xl:leading-snug">
+            خوابینه؛
+            <span className="block text-[#F5820A]">خانه‌ی خواب آرام</span>
+          </h1>
+
+          <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-slate-300 md:text-base md:leading-9 lg:mx-0">
+            هر روزِ خوب از یک خواب خوب شروع می‌شود. از میان بیش از هزار پارچه
+            انتخاب کنید؛ با لطافتی که حس می‌کنید، دوختی که می‌ماند و طرحی که
+            اتاق خوابتان را دوست‌داشتنی‌تر می‌کند.
+          </p>
+
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
+            <Link
+              href="/products"
+              className="flex h-12 items-center justify-center gap-2 rounded-xl bg-[#F5820A] px-7 text-sm font-bold text-[#121640] transition hover:bg-[#ff9a2e]"
+            >
+              مشاهده محصولات
+              <ArrowLeft size={18} />
+            </Link>
+            <Link
+              href="/about-us"
+              className="flex h-12 items-center justify-center rounded-xl border border-white/20 bg-white/5 px-7 text-sm font-semibold transition hover:bg-white/15"
+            >
+              سفارش اختصاصی
+            </Link>
+          </div>
+
+          <dl className="mt-10 grid grid-cols-3 gap-3 border-t border-white/10 pt-6">
+            {highlights.map((item) => (
+              <div key={item.label} className="flex flex-col-reverse gap-1">
+                <dt className="text-[11px] leading-5 text-slate-400 md:text-xs">
+                  {item.label}
+                </dt>
+                <dd className="text-lg font-bold md:text-2xl">{item.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-      )}
+
+        {col1 && (
+          <div
+            dir="ltr"
+            className="relative mx-auto flex h-[50vh] w-full max-w-xl skew-x-[-8deg] gap-2 overflow-hidden px-2 [mask-image:linear-gradient(to_bottom,transparent,black_12%,black_88%,transparent)] md:h-[65vh] lg:h-[80vh]"
+          >
+            <VerticalSlider cards={col1} duration={20} direction="up" />
+            <VerticalSlider cards={col2} duration={15} direction="down" />
+            <VerticalSlider cards={col3} duration={25} direction="up" />
+          </div>
+        )}
+      </div>
     </section>
   );
 }

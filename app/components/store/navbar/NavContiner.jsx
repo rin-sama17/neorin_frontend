@@ -33,7 +33,7 @@ const NavContainer = ({ children }) => {
       ref={containerRef}
       style={{ top: showNavbar ? 0 : -height }}
       className={cn(
-        " md:sticky hidden md:block left-0 right-0 z-50 bg-white/95 backdrop-blur-md transition-[top] duration-300 border-b border-slate-100",
+        " md:sticky  block left-0 right-0 z-50 bg-white/95 backdrop-blur-md transition-[top] duration-300 border-b border-slate-100",
       )}
     >
       {children}

@@ -1,198 +1,6 @@
 {
   "node": {
-    "0010d7d4dc2a6d7ea864e25df5601e64a60057acd5": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getUsers",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getUsers",
-      "filename": "app/admin/services/index.js"
-    },
-    "00231f938a2f6b72de572761434345455b2b120705": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getColors",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getColors",
-      "filename": "app/admin/services/index.js"
-    },
-    "00392cdab601680d4e83b61b8c7b56da03da5275a6": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getSettings",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getSettings",
-      "filename": "app/admin/services/index.js"
-    },
-    "00499d9c4fcd263c0a1101463187011e3df211d081": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getSizes",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getSizes",
-      "filename": "app/admin/services/index.js"
-    },
-    "006648a4b4a05aa64c2e3e81b139a193aa5329679b": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getDiscounts",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getDiscounts",
-      "filename": "app/admin/services/index.js"
-    },
-    "0071e5b48d991fe406ddddea6f18c226bffe929dcd": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getFabrics",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getFabrics",
-      "filename": "app/admin/services/index.js"
-    },
-    "00793c1dbca25d7a724fb5e1dfe49d0b3aceaf7406": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getProducts",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getProducts",
-      "filename": "app/admin/services/index.js"
-    },
-    "007af87eccf1414501c67187b59c25a9c548b2d62b": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getSliders",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getSliders",
-      "filename": "app/admin/services/index.js"
-    },
-    "00888db499b9f78716a870f5beb0dfe6c0bb0939e9": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getCategoryValues",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getCategoryValues",
-      "filename": "app/admin/services/index.js"
-    },
-    "008980ec0b3c2853876556189d7a5c6e11b6aa46e4": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getPermissions",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getPermissions",
-      "filename": "app/admin/services/index.js"
-    },
-    "00cfe5d7bf692ac4435332d18ff3b3b7d835d2295f": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getAttributes",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getAttributes",
-      "filename": "app/admin/services/index.js"
-    },
-    "00d8c920cc444e9d6fc20288c2e8fff5e3345d7a6e": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getCategories",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getCategories",
-      "filename": "app/admin/services/index.js"
-    },
-    "00e4d045840414e1398ef71ca78139f399b1914711": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getCustomProducts",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getCustomProducts",
-      "filename": "app/admin/services/index.js"
-    },
-    "00e59a7ff23bf1a92fd052828f6d01bdc700875f4e": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getCities",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getCities",
-      "filename": "app/admin/services/index.js"
-    },
-    "00ee94c51efe47c1c1d85eec82c43bdb8ce7183699": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getCalculationProfiles",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getCalculationProfiles",
-      "filename": "app/admin/services/index.js"
-    },
-    "00f0eb316943c5803e7b20d606a66c0d37f1fc6f67": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getPages",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getPages",
-      "filename": "app/admin/services/index.js"
-    },
-    "00f5496e692517bd7ded02eeeeeeaa865bc3094f5e": {
+    "0033eb1e54b8c4bd84e2d432c13d92d4053ff90df7": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,
@@ -204,19 +12,199 @@
       "exportedName": "getRoles",
       "filename": "app/admin/services/index.js"
     },
-    "401577264e6d5eab4ef49b5d8a83e424e740c57551": {
+    "003a19daacb82548130ed1d945937885d6a308a9e2": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,
           "async": false,
-          "exportedName": "getColor",
+          "exportedName": "getCustomProducts",
           "filename": "app/admin/services/index.js"
         }
       },
-      "exportedName": "getColor",
+      "exportedName": "getCustomProducts",
       "filename": "app/admin/services/index.js"
     },
-    "4017193bdddf8123a404f9710a9e88a18495c5a670": {
+    "0048a2a313f74105a2c8f8fdfbae2792fb8b6ffc98": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getPermissions",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getPermissions",
+      "filename": "app/admin/services/index.js"
+    },
+    "0067e730825ed3c168342327bdae63fe4e76eb57f6": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getPages",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getPages",
+      "filename": "app/admin/services/index.js"
+    },
+    "0077a8c02df57d215cdff8aa47f5b50ac8cbd086e8": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getProducts",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getProducts",
+      "filename": "app/admin/services/index.js"
+    },
+    "007d8305520630bef63e87b59109f90f0c17355e24": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getFabrics",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getFabrics",
+      "filename": "app/admin/services/index.js"
+    },
+    "009384aac1560515f9c433920db4266f65809ebfdd": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getSizes",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSizes",
+      "filename": "app/admin/services/index.js"
+    },
+    "009579f0a3c20e56b696a0f380532db1642874a33e": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getAttributes",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getAttributes",
+      "filename": "app/admin/services/index.js"
+    },
+    "00a352e317f91851b3194d84fffade7983a40b6430": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getCategoryValues",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategoryValues",
+      "filename": "app/admin/services/index.js"
+    },
+    "00a44773bef1a12cea430ea8e947fa9ee935f1cf87": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getCalculationProfiles",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCalculationProfiles",
+      "filename": "app/admin/services/index.js"
+    },
+    "00a52a4d40d5bca0c95e5db6daf46ce3e51d2bfda8": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getSettings",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSettings",
+      "filename": "app/admin/services/index.js"
+    },
+    "00aaf4b1af0da48dcd97664209782f3d0497d18312": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getColors",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getColors",
+      "filename": "app/admin/services/index.js"
+    },
+    "00b100a6cb048faa76f1d451e63bbae3534919bb38": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getSliders",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSliders",
+      "filename": "app/admin/services/index.js"
+    },
+    "00bb22d965d61a40816ed23d879e4ba60debb3a9ec": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getDiscounts",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getDiscounts",
+      "filename": "app/admin/services/index.js"
+    },
+    "00eef107f3737e16de9456ab624dfe68b6088d0bf2": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getCities",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCities",
+      "filename": "app/admin/services/index.js"
+    },
+    "00f124da1221c3ff2726e0df13b5e2997e2cf6bea5": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getUsers",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getUsers",
+      "filename": "app/admin/services/index.js"
+    },
+    "00f9216e1378bc011f4e74f4da0b26831cc60dffb9": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getCategories",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategories",
+      "filename": "app/admin/services/index.js"
+    },
+    "40028c562f62596226658668db113c74426222332b": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,
@@ -228,103 +216,19 @@
       "exportedName": "getCategory",
       "filename": "app/admin/services/index.js"
     },
-    "40296f29897fd248028fab3d984f0c267e479a8a72": {
+    "400dd3926df73902cbc5bb99047022230466255ff9": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,
           "async": false,
-          "exportedName": "getSlider",
+          "exportedName": "getColor",
           "filename": "app/admin/services/index.js"
         }
       },
-      "exportedName": "getSlider",
+      "exportedName": "getColor",
       "filename": "app/admin/services/index.js"
     },
-    "404de2c3761ed4d403b9151754294f7bfb4ecc51cf": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getUser",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getUser",
-      "filename": "app/admin/services/index.js"
-    },
-    "40732213c81284759a1ece9fc72093462a520f560a": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getSize",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getSize",
-      "filename": "app/admin/services/index.js"
-    },
-    "407666c2751ec3c34be5ca742bf0bffe43be16179e": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getCategoryValue",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getCategoryValue",
-      "filename": "app/admin/services/index.js"
-    },
-    "40898186a4d92af57202924cb143210aaccdb6c861": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getProduct",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getProduct",
-      "filename": "app/admin/services/index.js"
-    },
-    "409963c8e7324d19d755aa3b3cbc3ff5a0e0c0dfd9": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getDiscount",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getDiscount",
-      "filename": "app/admin/services/index.js"
-    },
-    "40b5db6f8eb6a1e2081e8fb8460841ffd8d77cec92": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getPage",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getPage",
-      "filename": "app/admin/services/index.js"
-    },
-    "40bcb4da10242206ae2e0d5ab1503105dadab3393f": {
-      "workers": {
-        "app/admin/discount/page": {
-          "moduleId": 75341,
-          "async": false,
-          "exportedName": "getFabric",
-          "filename": "app/admin/services/index.js"
-        }
-      },
-      "exportedName": "getFabric",
-      "filename": "app/admin/services/index.js"
-    },
-    "40d613293da7381a1533f64ae59af3180c415a402b": {
+    "403c505f2cf46138ea849fe904250abc9de8ae1993": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,
@@ -336,7 +240,79 @@
       "exportedName": "getRole",
       "filename": "app/admin/services/index.js"
     },
-    "40e3da3e2ab1ccebf1605776ae8ed359e0080775f7": {
+    "404bf7ca2247a8173f4863aaed016b81a82fcc1f11": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getCategoryValue",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getCategoryValue",
+      "filename": "app/admin/services/index.js"
+    },
+    "4078effe77c2bc6878f74dae176bf966b905b14a96": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getUser",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getUser",
+      "filename": "app/admin/services/index.js"
+    },
+    "4083853dadd0c865909ea15e04ce8539331abe07d9": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getPage",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getPage",
+      "filename": "app/admin/services/index.js"
+    },
+    "4094984d64ac588c9c6c182597544bc35f7bf270ac": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getSize",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSize",
+      "filename": "app/admin/services/index.js"
+    },
+    "40be605d14193ad02e1ff0214bff29555e8a860947": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getSlider",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getSlider",
+      "filename": "app/admin/services/index.js"
+    },
+    "40bf69d1e719cbd728f81fb7382e849ad48b039332": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getProduct",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getProduct",
+      "filename": "app/admin/services/index.js"
+    },
+    "40d1af7f89c6f4b35868b6178ee0f0e0c276be3553": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,
@@ -348,7 +324,31 @@
       "exportedName": "getAttribute",
       "filename": "app/admin/services/index.js"
     },
-    "60b710c9777ac0b20d6b66d5ecad890286c2dd9067": {
+    "40d7aacb0750a2d679823d9ad4c321dbeef3f30d1e": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getFabric",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getFabric",
+      "filename": "app/admin/services/index.js"
+    },
+    "40fe7939b2e7887738b11f00860f7f04fd4621ee1b": {
+      "workers": {
+        "app/admin/discount/page": {
+          "moduleId": 75341,
+          "async": false,
+          "exportedName": "getDiscount",
+          "filename": "app/admin/services/index.js"
+        }
+      },
+      "exportedName": "getDiscount",
+      "filename": "app/admin/services/index.js"
+    },
+    "6074caca58ce8accd611e8c511de99188436601008": {
       "workers": {
         "app/admin/discount/page": {
           "moduleId": 75341,

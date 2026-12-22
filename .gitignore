@@ -1,4 +1,5 @@
-# عمومی
+
+# General
 .DS_Store
 Thumbs.db
 .idea/
@@ -6,7 +7,7 @@ Thumbs.db
 *.log
 *.swp
 
-# وابستگی‌ها
+# Dependencies
 /node_modules
 /.pnp
 .pnp.*
@@ -17,27 +18,35 @@ Thumbs.db
 !.yarn/versions
 
 # Next.js
+/.next/
 /out/
 /build/
 next-env.d.ts
 
-# تست
+# Testing
 /coverage
 
-# متغیرهای محیطی
+# Environment variables
 .env
-.env*.local
+.env.*
+!.env.example
+!.env.*.example
 
 # Vercel
-.vercel
+.vercel/
 
 # TypeScript
 *.tsbuildinfo
 
-# لاگ‌های پکیج‌منیجر
+# Package manager logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# Archives
 *.zip
-.next/dev/cache
+
+# Build outputs
+/dist/
+/.cache/

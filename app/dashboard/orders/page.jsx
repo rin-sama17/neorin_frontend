@@ -1,28 +1,46 @@
-import { fetchJson } from '@/lib/fetchJson';
-import OrdersList from '../components/OrderList';
+import { redirect } from "next/navigation";
+import { fetchJson } from "@/lib/fetchJson";
+import OrdersList from "../components/OrderList";
 
-// Replace with your real service, e.g. lib/dashboard-service.js
-async function getOrders({ status, page }) {
+const first = (value) => (Array.isArray(value) ? value[0] : value);
+
+function parsePage(value) {
+  const n = Number.parseInt(first(value), 10);
+  return Number.isInteger(n) && n > 0 ? n : 1;
+}
+
+function buildQuery({ status, page }) {
   const params = new URLSearchParams();
-  if (status && status !== 'all') params.set('status', status);
-  if (page > 1) params.set('page', String(page));
+  if (status && status !== "all") params.set("status", status);
+  if (page > 1) params.set("page", String(page));
+  const qs = params.toString();
+  return qs ? `?${qs}` : "";
+}
 
-  const res = await fetchJson(`orders?${params.toString()}`);
-  return res.json();
+async function getOrders({ status, page }) {
+  return fetchJson(`orders${buildQuery({ status, page })}`);
 }
 
 export default async function OrdersPage({ searchParams }) {
-  // Next.js 16: searchParams is async, same as params
-  const { status = 'all', page = '1' } = await searchParams;
-  const currentPage = Number(page) || 1;
+  const sp = await searchParams;
+  const status = first(sp.status) || "all";
+  const page = parsePage(sp.page);
 
-  const { data: orders, meta } = await getOrders({ status, page: currentPage });
+  const { data: orders = [], meta } = await getOrders({ status, page });
+
+  const totalPages = meta?.last_page ?? 1;
+
+  // صفحه‌ی خارج از محدوده → برگرد به آخرین صفحه
+  if (page > totalPages) {
+    redirect(`/dashboard/orders${buildQuery({ status, page: totalPages })}`);
+  }
+
   return (
     <OrdersList
       orders={orders}
       activeStatus={status}
-      currentPage={meta?.current_page ?? currentPage}
-      totalPages={meta?.last_page ?? 1}
+      currentPage={meta?.current_page ?? page}
+      totalPages={totalPages}
     />
   );
 }
