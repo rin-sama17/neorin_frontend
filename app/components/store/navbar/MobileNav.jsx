@@ -17,7 +17,7 @@ const MOBILE_ITEMS = [
   { href: "/products", label: "محصولات", icon: BedDouble },
   { href: "/categories", label: "دسته بندی", icon: Apple },
   { href: "/cart", label: "سبد خرید", icon: ShoppingCart },
-  { href: "/dashboard/profile", label: "پروفایل", icon: User },
+  { href: "/dashboard", label: "پروفایل", icon: User },
 ];
 
 export function MobileNav() {

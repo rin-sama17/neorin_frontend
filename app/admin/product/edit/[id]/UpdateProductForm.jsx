@@ -8,16 +8,123 @@ import SelectDropdown from "@/common/inputs/Selector";
 import { useProductRequest } from "@/admin/hooks/useProductRequest";
 import { convertToForm } from "@/utility";
 import ImageUploader from "@/common/image/ImageUploader";
+import ProductColorImages from "../../create/ProductColorImages";
 
 const PUBLIC_URL = "https://khabine.ir";
 
-const emptySize = {
+const emptySize = () => ({
+  key: Math.random().toString(36).slice(2),
   size_id: "",
   price: "",
   stock: "",
   image: "",
   had_image: false,
+});
+
+const toSizeRow = (s) => ({
+  key: String(s.id),
+  size_id: s.size_id ?? "",
+  price: s.original_price ?? "",
+  stock: s.stock ?? 0,
+  image: s.image ?? "",
+  had_image: !!s.image,
+});
+
+const getInitialValues = (product) => {
+  const sizes = (product.sizes ?? []).map(toSizeRow);
+
+  return {
+    title: product.title ?? "",
+    description: product.description ?? "",
+    material: product.material ?? "",
+    category_id: product.category?.id ?? "",
+    color_ids: product.colors?.map((c) => c.id) ?? [],
+    fabric_ids: product.fabrics?.map((f) => f.id) ?? [],
+    is_special: Number(product.is_special ?? 0),
+    status: Number(product.status ?? 1),
+    meta_title: product.seo?.meta_title ?? "",
+    meta_description: product.seo?.meta_description ?? "",
+    city_id: product.city?.id ?? "",
+    image: product.image?.currentImage ?? null,
+    gallery: (product.gallery ?? []).map((g) => ({
+      key: `old-${g.id}`,
+      id: g.id,
+      path: g.image?.currentImage,
+      color_id: g.color_id ?? 0,
+    })),
+    tags: product.tags ?? "",
+    sizes: sizes.length ? sizes : [emptySize()],
+  };
 };
+
+const buildFormData = (values, rows, product) => {
+  const { sizes: _sizes, gallery, image, ...rest } = values;
+  const data = convertToForm(rest);
+
+  if (image instanceof File) {
+    data.append("image", image);
+  } else if (product.image && !image) {
+    data.append("delete_main_image", 1);
+  }
+
+  // رنگِ حذف‌شده یا «عمومی» به صورت خالی ارسال می‌شود
+  const colorOf = (item) =>
+    values.color_ids.some((id) => String(id) === String(item.color_id))
+      ? item.color_id
+      : "";
+
+  // عکس‌های حذف‌شده
+  (product.gallery ?? [])
+    .filter((g) => !gallery.some((item) => item.id === g.id))
+    .forEach((g) => data.append("deleted_gallery_ids[]", g.id));
+
+  // تغییر رنگ عکس‌های قبلی
+  gallery
+    .filter((item) => item.id)
+    .forEach((item) =>
+      data.append(`gallery_colors[${item.id}]`, colorOf(item)),
+    );
+
+  // عکس‌های جدید
+  gallery
+    .filter((item) => item.file)
+    .forEach((item, i) => {
+      data.append(`images[${i}]`, item.file);
+      data.append(`image_colors[${i}]`, colorOf(item));
+    });
+  // تا بتوان همه‌ی رنگ‌ها یا پارچه‌ها را پاک کرد
+  if (!values.color_ids.length) data.append("color_ids[]", "");
+  if (!values.fabric_ids.length) data.append("fabric_ids[]", "");
+
+  // قیمت و موجودی محصول از روی سایزها محاسبه می‌شود
+  data.append("price", Math.min(...rows.map((r) => Number(r.price) || 0)));
+  data.append(
+    "stock",
+    rows.reduce((sum, r) => sum + (Number(r.stock) || 0), 0),
+  );
+
+  // سایزی که ارسال نشود soft delete می‌شود
+  rows.forEach((row, i) => {
+    data.append(`sizes[${i}][size_id]`, row.size_id);
+    data.append(`sizes[${i}][price]`, row.price);
+    data.append(`sizes[${i}][stock]`, row.stock === "" ? 0 : row.stock);
+
+    if (row.image instanceof File) {
+      data.append(`sizes[${i}][image]`, row.image);
+    } else if (row.had_image && !row.image) {
+      data.append(`sizes[${i}][delete_image]`, 1);
+    }
+  });
+
+  return data;
+};
+
+// کلیدهای تخت لاراول (sizes.0.price) را به ساختار تو در تو تبدیل می‌کند
+const toNestedErrors = (errs) =>
+  Object.entries(errs ?? {}).reduce(
+    (nested, [key, msg]) => setIn(nested, key, msg),
+    {},
+  );
 
 const Spinner = () => (
   <svg
@@ -54,94 +161,29 @@ const UpdateProductForm = ({
   // بعد از موفقیت، تا تکمیل ریدایرکت دکمه فعال نشود
   const [done, setDone] = useState(false);
 
-  const existingSizes = (product.sizes ?? product.productSizes ?? []).map(
-    (s) => ({
-      size_id: s.size_id ?? s.size?.id ?? "",
-      price: s.price ?? s.original_price ?? "",
-      stock: s.stock ?? 0,
-      image: s.image ?? "",
-      had_image: !!s.image,
-    }),
-  );
+  const handleSubmit = async (values, { setErrors }) => {
+    const rows = values.sizes.filter((s) => s.size_id !== "");
+
+    if (rows.length === 0) {
+      setErrors({ sizes: "حداقل یک سایز برای محصول انتخاب کنید" });
+      return;
+    }
+
+    try {
+      // خطاها توسط toast.promise در هوک نمایش داده می‌شوند
+      await updateProduct({
+        productId: product.id,
+        data: buildFormData(values, rows, product),
+        setErrors: (errs) => setErrors(toNestedErrors(errs)),
+      });
+      setDone(true);
+    } catch {
+      // دکمه دوباره فعال می‌شود تا کاربر اصلاح و دوباره ارسال کند
+    }
+  };
 
   return (
-    <Formik
-      initialValues={{
-        title: product.title ?? "",
-        description: product.description ?? "",
-        material: product.material ?? "",
-        category_id: product.category?.id ?? "",
-        color_ids: product.colors?.map((c) => c.id) ?? [],
-        fabric_ids: product.fabrics?.map((f) => f.id) ?? [],
-        is_special: Number(product.is_special ?? 0),
-        status: Number(product.status ?? 1),
-        meta_title: product.seo?.meta_title ?? "",
-        meta_description: product.seo?.meta_description ?? "",
-        city_id: product.city?.id ?? "",
-        image: product.image.currentImage ?? null,
-        tags: product.tags ?? "",
-        sizes: existingSizes.length ? existingSizes : [{ ...emptySize }],
-      }}
-      onSubmit={async (values, { setErrors }) => {
-        const rows = values.sizes.filter((s) => s.size_id !== "");
-
-        if (rows.length === 0) {
-          setErrors({ sizes: "حداقل یک سایز برای محصول انتخاب کنید" });
-          return;
-        }
-
-        const { sizes: _s, ...rest } = values;
-        const data = convertToForm(rest);
-
-        // اگر عکس اصلی قبلاً بوده و کاربر برداشته
-        if (product.image && !values.image) {
-          data.append("delete_main_image", 1);
-        }
-
-        // قیمت و موجودی محصول از روی سایزها محاسبه می‌شود
-        const prices = rows.map((r) => Number(r.price) || 0);
-        data.append("price", Math.min(...prices));
-        data.append(
-          "stock",
-          rows.reduce((sum, r) => sum + (Number(r.stock) || 0), 0),
-        );
-
-        // سایزها: هر سایزی که ارسال نشود soft delete می‌شود
-        rows.forEach((row, i) => {
-          data.append(`sizes[${i}][size_id]`, row.size_id);
-          data.append(`sizes[${i}][price]`, row.price);
-          data.append(`sizes[${i}][stock]`, row.stock === "" ? 0 : row.stock);
-
-          if (row.image instanceof File) {
-            data.append(`sizes[${i}][image]`, row.image);
-          } else if (row.had_image && !row.image) {
-            data.append(`sizes[${i}][delete_image]`, 1);
-          }
-        });
-
-        // کلیدهای تخت لاراول (sizes.0.price) را به ساختار تو در تو تبدیل می‌کند
-        const setNestedErrors = (errs) => {
-          if (!errs) return setErrors({});
-          let nested = {};
-          Object.entries(errs).forEach(([key, msg]) => {
-            nested = setIn(nested, key, msg);
-          });
-          setErrors(nested);
-        };
-
-        try {
-          // خطاها توسط toast.promise در هوک نمایش داده می‌شوند
-          await updateProduct({
-            productId: product.id,
-            data,
-            setErrors: setNestedErrors,
-          });
-          setDone(true);
-        } catch (error) {
-          // دکمه دوباره فعال می‌شود تا کاربر بتواند اصلاح و دوباره ارسال کند
-        }
-      }}
-    >
+    <Formik initialValues={getInitialValues(product)} onSubmit={handleSubmit}>
       {({ setFieldValue, values, errors, isSubmitting }) => {
         const busy = isSubmitting || done;
         const selectedSizeIds = values.sizes.map((s) => String(s.size_id));
@@ -160,7 +202,6 @@ const UpdateProductForm = ({
                   value={values.image}
                   isLink
                   name="image"
-                  multiple
                   setFieldValue={setFieldValue}
                 />
               </div>
@@ -204,7 +245,7 @@ const UpdateProductForm = ({
                           </h3>
                           <button
                             type="button"
-                            onClick={() => push({ ...emptySize })}
+                            onClick={() => push(emptySize())}
                             disabled={
                               values.sizes.length >= (sizes?.data?.length || 1)
                             }
@@ -223,7 +264,7 @@ const UpdateProductForm = ({
                         <div className="space-y-3">
                           {values.sizes.map((row, i) => (
                             <div
-                              key={i}
+                              key={row.key}
                               className="bg-white rounded-lg border p-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 [&>*]:min-w-0"
                             >
                               <SelectDropdown
@@ -259,10 +300,11 @@ const UpdateProductForm = ({
                                 <div className="max-w-[160px]">
                                   <ImageUploader
                                     heightClass="h-32"
+                                    isLink
                                     value={
                                       row.image instanceof File
                                         ? row.image
-                                        : row.image?.currentImage
+                                        : (row.image?.currentImage ?? null)
                                     }
                                     name={`sizes.${i}.image`}
                                     setFieldValue={setFieldValue}
@@ -309,15 +351,9 @@ const UpdateProductForm = ({
                   ]}
                 />
 
-                <SelectDropdown
-                  label="رنگ ها"
-                  name="color_ids"
-                  options={colors?.data || []}
-                  placeholder="انتخاب رنگ"
-                  multiple
-                  showColor
-                />
-
+                <div className="sm:col-span-2 lg:col-span-3">
+                  <ProductColorImages colors={colors?.data || []} />
+                </div>
                 <SelectDropdown
                   label="پارچه ها"
                   name="fabric_ids"

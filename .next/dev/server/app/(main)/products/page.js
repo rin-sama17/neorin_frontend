@@ -11,7 +11,7 @@ R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidde
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0l_sp0x.js")
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_global-error_0-o-goa.js")
 R.c("server/chunks/ssr/node_modules_1_d___f._.js")
-R.c("server/chunks/ssr/app_13vo9oz._.js")
+R.c("server/chunks/ssr/app_1m0gcl0._.js")
 R.c("server/chunks/ssr/app_(main)_not-found_jsx_00tnga1._.js")
 R.c("server/chunks/ssr/app_0zukua3._.js")
 R.c("server/chunks/ssr/_next-internal_server_app_(main)_products_page_actions_0btz-s_.js")

@@ -9,6 +9,7 @@ import { useProductRequest } from "@/admin/hooks/useProductRequest";
 import { convertToForm } from "@/utility";
 import ImageUploader from "@/common/image/ImageUploader";
 import SelectDropdown from "@/common/inputs/Selector";
+import ProductColorImages from "./ProductColorImages";
 
 const PUBLIC_URL = "https://khabine.ir";
 
@@ -55,6 +56,7 @@ const CreateProductForm = ({ categories, cities, colors, fabrics, sizes }) => {
         material: "",
         category_id: "",
         image: "",
+        gallery: [],
         city_id: "",
         fabric_ids: [],
         color_ids: [],
@@ -74,9 +76,19 @@ const CreateProductForm = ({ categories, cities, colors, fabrics, sizes }) => {
           return;
         }
 
-        const { sizes: _s, category_values: _cv, ...rest } = values;
+        const { sizes: _s, category_values: _cv, gallery, ...rest } = values;
         const data = convertToForm(rest);
 
+        gallery.forEach((item, i) => {
+          data.append(`images[${i}]`, item.file);
+
+          // رنگی که از لیست رنگ‌های محصول حذف شده، ارسال نمی‌شود
+          if (
+            values.color_ids.some((id) => String(id) === String(item.color_id))
+          ) {
+            data.append(`image_colors[${i}]`, item.color_id);
+          }
+        });
         // قیمت و موجودی محصول از روی سایزها محاسبه می‌شود
         const prices = rows.map((r) => Number(r.price) || 0);
         data.append("price", Math.min(...prices));
@@ -304,7 +316,7 @@ const CreateProductForm = ({ categories, cities, colors, fabrics, sizes }) => {
                     { id: 0, name: "خیر" },
                   ]}
                 />
-
+                {/* 
                 <SelectDropdown
                   label="رنگ ها"
                   name="color_ids"
@@ -312,8 +324,10 @@ const CreateProductForm = ({ categories, cities, colors, fabrics, sizes }) => {
                   placeholder="انتخاب رنگ"
                   multiple
                   showColor
-                />
-
+                /> */}
+                <div className="sm:col-span-2 lg:col-span-3">
+                  <ProductColorImages colors={colors?.data || []} />
+                </div>
                 <SelectDropdown
                   label="پارچه ها"
                   name="fabric_ids"

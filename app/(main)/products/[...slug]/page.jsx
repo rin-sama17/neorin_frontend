@@ -7,7 +7,7 @@ const page = async ({ params }) => {
   const { slug } = await params;
   const product = await getProduct(slug[1]);
   return (
-    <div className="container">
+    <div className="md:container">
       <ProductDetails product={product.data} />
     </div>
   );

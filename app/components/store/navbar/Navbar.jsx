@@ -5,6 +5,7 @@ import MobileMenu from "../MobileMenu";
 import { getCategories } from "@/services";
 import Link from "next/link";
 import NavCategory from "./NavCategory";
+import UserNavigations from "./UserNavigations";
 
 const Navbar = async () => {
   const { data: categories = [] } = await getCategories();
@@ -22,8 +23,8 @@ const Navbar = async () => {
             <NavCategory categories={categories} />
             <NavContent />
           </div>
-
           <NavSearch />
+          <UserNavigations />
         </div>
       </div>
     </NavContainer>

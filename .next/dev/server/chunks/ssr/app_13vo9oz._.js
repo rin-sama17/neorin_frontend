@@ -902,9 +902,9 @@ async function fetchJson(url, init = {}) {
     const cookieStore = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$headers$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cookies"])();
     const cookieHeader = cookieStore.toString();
     const xsrfToken = cookieStore.get("XSRF-TOKEN")?.value;
-    const frontendUrl = ("TURBOPACK compile-time value", "https://khabine.ir") || "http://localhost:3000";
+    const frontendUrl = ("TURBOPACK compile-time value", "http://localhost:3000") || "http://localhost:3000";
     try {
-        const res = await fetch(`${("TURBOPACK compile-time value", "https://api.khabine.ir")}/api/${url}`, {
+        const res = await fetch(`${("TURBOPACK compile-time value", "http://localhost:8000")}/api/${url}`, {
             method: "GET",
             cache: "no-store",
             ...init,
@@ -979,7 +979,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 async function getMe() {
-    const res = await fetch(`${("TURBOPACK compile-time value", "https://api.khabine.ir")}/api/me`, {
+    const res = await fetch(`${("TURBOPACK compile-time value", "http://localhost:8000")}/api/me`, {
         method: "GET",
         headers: {
             Accept: "application/json"
