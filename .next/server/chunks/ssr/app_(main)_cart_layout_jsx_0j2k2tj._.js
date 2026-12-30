@@ -1,3 +1,0 @@
-module.exports=[47762,a=>{"use strict";var b=a.i(87924),c=a.i(2990),d=a.i(50944);a.s(["default",0,({children:a})=>{let{user:e}=(0,c.useAuth)();return e&&(0,d.redirect)("/dashboard/cart"),(0,b.jsxs)("div",{className:"container py-6 min-h-dvh",children:[(0,b.jsx)("h1",{className:"text-lg font-semibold text-text-primary mb-6",children:"سبد خرید"}),(0,b.jsx)("div",{className:"  gap-6",children:a})]})}])}];
-
-//# sourceMappingURL=app_%28main%29_cart_layout_jsx_0j2k2tj._.js.map
